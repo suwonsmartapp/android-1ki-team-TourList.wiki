@@ -18,5 +18,6 @@
 * ListView : lv, listview
 
 # 커밋 방법
+아래 그림에서 7,8,9 를 생략하는 방법으로
 ![](http://kik.xii.jp/wp/wp-content/uploads/2012/07/github2.png)
 ![](http://kik.xii.jp/wp/wp-content/uploads/2012/07/github1.png)
