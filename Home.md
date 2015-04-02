@@ -17,6 +17,9 @@
 * EditText : et, edittext
 * ListView : lv, listview
 
+# Issue 가 닫히는 커밋 메시지
+* fixed #이슈번호
+
 # 커밋 방법
 아래 그림에서 7,8,9 를 생략하는 방법으로
 ![](http://kik.xii.jp/wp/wp-content/uploads/2012/07/github2.png)
